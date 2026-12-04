@@ -1,2 +1,5 @@
 # package-manager
-Package manager source code, wrappers, or custom config overlays.
+
+Status: scaffold (README only; implementation pending).
+
+Package manager source code, wrappers, or custom configuration overlays.
